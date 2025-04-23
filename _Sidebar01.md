@@ -1,6 +1,0 @@
-Sidebar01
-Sidebar02
-Sidebar03
-Sidebar04
-Sidebar05
-Sidebar06
